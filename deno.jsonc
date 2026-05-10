@@ -1,0 +1,30 @@
+{
+	"lock": false,
+	"exports": {},
+	"tasks": {
+		"test": "deno test -R"
+	},
+	"imports": {
+		"@std/async": "jsr:@std/async@^1.3.0",
+		"@std/html": "jsr:@std/html@^1.0.6"
+	},
+	"fmt": {
+		"semiColons": false,
+		"useTabs": true,
+		"lineWidth": 120,
+		"indentWidth": 4,
+		"singleQuote": true,
+		"proseWrap": "preserve",
+		"exclude": ["README.md"]
+	},
+	"compilerOptions": { "strict": true },
+	"lint": {
+		"exclude": [],
+		"rules": {
+			"tags": ["recommended"],
+			"exclude": [],
+			"include": []
+		}
+	},
+	"exclude": []
+}
